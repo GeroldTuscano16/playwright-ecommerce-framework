@@ -1,7 +1,7 @@
 const { test, expect } = require('@playwright/test');
 
-const LoginPage = require('pages/LoginPage');
-const InventoryPage = require('pages/InventoryPage');
+const LoginPage = require('../../pages/LoginPage');
+const InventoryPage = require('../../pages/InventoryPage');
 const data = require('../../fixtures/test-data');
 
 test('@smoke login should work', async ({ page }) => {

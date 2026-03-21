@@ -1,5 +1,5 @@
 const { test } = require('@playwright/test');
-const LoginPage = require('pages/LoginPage');
+const LoginPage = require('../../pages/LoginPage');
 const data = require('../../fixtures/test-data');
 
 test('authenticate and save session', async ({ page }) => {
